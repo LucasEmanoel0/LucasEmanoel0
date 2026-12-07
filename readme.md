@@ -20,7 +20,7 @@
 ```ts
 const lucas = {
   location: "Brasil 🇧🇷",
-  studying: "Bacharelado em Ciência e Tecnologia",
+  studying: "Engenharia da Computação",
   focus: ["Front-end", "React", "TypeScript"],
   learning: ["Node.js", "Express", "SQL & NoSQL"],
   languages: ["Português", "English"],
